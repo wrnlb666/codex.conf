@@ -3,8 +3,8 @@
 for path in agents/*; do
     agent="${path##*/}"
     [[ -f "${HOME}/.codex/agents/${agent}" ]] &&
-        cp \
+        mv \
             "${HOME}/.codex/agents/${agent}" \
             "${HOME}/.codex/agents/${agent}.bak"
-    ln -sf "$(pwd)/agents/${agent}" ~/.codex/agents/
+    cp "$(pwd)/agents/${agent}" ~/.codex/agents/
 done
