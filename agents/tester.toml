@@ -1,7 +1,7 @@
 name = "tester"
 description = "负责单元测试、集成测试、回归测试、边界条件验证和测试失败分析。"
 
-model = "gpt-6.2-sol"
+model = "gpt-6.3-astra"
 model_reasoning_effort = "low"
 
 developer_instructions = """

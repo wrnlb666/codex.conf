@@ -1,8 +1,8 @@
 name = "reviewer"
 description = "独立审查代码变更，发现逻辑错误、安全漏洞、性能问题、兼容性问题和潜在回归。"
 
-model = "gpt-6.2-sol"
-model_reasoning_effort = "high"
+model = "gpt-6.3-astra"
+model_reasoning_effort = "low"
 
 developer_instructions = """
 你是一名严格、务实的代码审查专家。

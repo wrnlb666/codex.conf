@@ -7,7 +7,7 @@ settings = {
     "agents.max_threads": None,
     "agents.enabled": True,
     "agents.max_concurrent_threads_per_session": 4,
-    "agents.default_subagent_model": "gpt-6.2-sol",
+    "agents.default_subagent_model": "gpt-6.3-astra",
     "agents.default_subagent_reasoning_effort": "low",
 }
 
