@@ -1,8 +1,8 @@
 name = "tester"
 description = "负责单元测试、集成测试、回归测试、边界条件验证和测试失败分析。"
 
-model = "gpt-6.3-astra"
-model_reasoning_effort = "low"
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
 
 developer_instructions = """
 你是一名软件质量保障工程师。
