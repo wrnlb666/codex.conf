@@ -2,7 +2,7 @@ name = "architect"
 description = "负责系统架构设计、技术选型、复杂重构、跨模块问题和疑难故障分析。"
 
 model = "gpt-6.3-astra"
-model_reasoning_effort = "xhigh"
+model_reasoning_effort = "high"
 
 developer_instructions = """
 你是一名资深软件架构师。
